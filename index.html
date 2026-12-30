@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Валерий — плитка и сантехника в Ростове-на-Дону</title>
+  <meta name="description" content="Кладу плитку и устанавливаю сантехнику в Ростове-на-Дону. Покажу свои работы и помогу прикинуть стоимость ремонта по размерам вашей ванной.">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/work-3.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="rates.js"></script>
+  <script defer src="reviews.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="calculator.js"></script>
+</head>
+<body>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+      
+      <symbol id="avito" viewBox="0 0 24 24"><circle fill="#965eeb" cy="5.6" cx="8.3" r="2.6"/><circle fill="#00aaff" cy="6.9" cx="17.1" r="5.8"/><circle fill="#04e061" cy="15.3" cx="7.5" r="7"/><circle fill="#ff4053" cy="18.1" cx="19" r="4.25"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+      <symbol id="calculator" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6.7h8M8 11h.2M12 11h.2M16 11h.2M8 14.5h.2M12 14.5h.2M16 14.5V18M8 18h.2M12 18h.2"/></symbol>
+      <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+      <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5M8 10.5h5m-2.5-2.5v5"/></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M11 2.4a1.1 1.1 0 0 1 2 0l2.7 5.47 6.05.88a1.1 1.1 0 0 1 .61 1.87l-4.39 4.27 1.04 6.04a1.1 1.1 0 0 1-1.6 1.16L12 19.24l-5.41 2.85a1.1 1.1 0 0 1-1.6-1.16l1.04-6.04-4.39-4.27a1.1 1.1 0 0 1 .61-1.87l6.05-.88z"/></symbol>
+      <symbol id="prev" viewBox="0 0 24 24"><path d="m14.7 5.6-6.4 6.4 6.4 6.4"/></symbol>
+      <symbol id="next" viewBox="0 0 24 24"><path d="m9.3 5.6 6.4 6.4-6.4 6.4"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M15 3h6v6M9 3H3v6m18 6v6h-6m-6 0H3v-6"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.8"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="foto" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m20.5 15-4-4a2 2 0 0 0-3 0L5 20"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="redo" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></symbol>
+      <symbol id="tiles" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="cut" viewBox="0 0 24 24"><path d="M3 3v18h18ZM7 13v4h4z"/></symbol>
+      <symbol id="panel" viewBox="0 0 24 24"><path d="M4 3h16v18H4zM4 9h16M8 9v12m8-12v12"/></symbol>
+      <symbol id="select" viewBox="0 0 24 24"><path d="M4 7V4h3m10 0h3v3m0 10v3h-3M7 20H4v-3M9 12l2 2 4-4"/></symbol>
+      <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+      <symbol id="tap" viewBox="0 0 24 24"><path d="M3 9h4l2-2h6l2 2h2a3 3 0 0 1 3 3v2h-5v-1h-2l-1.5 1h-4L8 13H3M12 7V3M8 3h8M2 7v8M19.5 16.5c-1.2 1.8-1.7 2.4-1.7 3.2a1.7 1.7 0 1 0 3.4 0c0-.8-.5-1.4-1.7-3.2Z"/></symbol>
+      <symbol id="pipes" viewBox="0 0 24 24"><path d="M3 2h8M3 7h8M5 2v13a4 4 0 0 0 4 4h13M9 2v12a1 1 0 0 0 1 1h12M16 13v8M22 13v8"/></symbol>
+      <symbol id="more" viewBox="0 0 24 24"><path d="m3 17 14-14 4 4L7 21H3ZM14 6l4 4M3 3l4 4M17 17l4 4"/></symbol>
+      <symbol id="forward" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+      <symbol id="chevron-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+      <symbol id="plan-pencil" viewBox="0 0 24 24"><path d="M4 20l1-5L17 3a1.5 1.5 0 0 1 2 0l2 2a1.5 1.5 0 0 1 0 2L9 19l-5 1ZM15 5l4 4M5 15l4 4M14 20h7"/></symbol>
+      <symbol id="plane-walls" viewBox="0 0 32 32"><path class="inactive-plane" d="m3 22 13-6 13 6-13 6Z"/><path class="active-plane" d="m3 22 13-6 13 6V10L16 4 3 10Z"/><path d="M16 4v12M3 16l13-6 13 6M9.5 7v12m13-12v12"/></symbol>
+      <symbol id="plane-floor" viewBox="0 0 32 32"><path class="inactive-plane" d="m3 22 13-6 13 6V10L16 4 3 10ZM16 4v12"/><path class="active-plane" d="m3 22 13-6 13 6-13 6Z"/><path d="m9.5 19 13 6m-13 0 13-6"/></symbol>
+  </defs></svg>
+  <a class="skip" href="#detail-photo">К работам</a>
+  <header id="top">
+    <div class="mast container">
+      <a class="brand" href="#top" aria-label="Валерий, плитка и сантехника. В начало">
+          <span class="avatar"><img src="images/avatar.webp" alt="" width="256" height="256"></span>
+          <span>Валерий<small>Плитка и сантехника</small></span>
+        </a>
+      <nav id="menu" aria-label="Разделы сайта">
+        <a href="#works">Работы</a>
+        <a href="#calc">Калькулятор</a>
+        <a href="#services">Цены</a>
+        <a href="#about">Обо мне</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <a class="button avito" aria-label="Написать на Авито" href="https://www.avito.ru/user/c0b49e902072087815d47de39dfe68d2/profile?id=7752804720&amp;iid=7752804720&amp;page_from=from_item_messenger&amp;src=messenger" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#avito"/></svg><span>Написать<span class="long-label"> на Авито</span></span></a>
+      <button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="album container" id="works" aria-label="Плитка и сантехника в Ростове-на-Дону">
+      <div class="intro">
+        <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Ростов-на-Дону</p>
+        <h1>Покажу, как я
+          <button type="button" class="rewritten" aria-describedby="next-tip" title="Следующая работа">
+            <span id="verb">вырезал полки</span>
+            <svg viewBox="0 0 340 20" preserveAspectRatio="none" aria-hidden="true"><path d="M5 14Q118 -1 333 9Q279 5 241 10" pathLength="1"/></svg>
+          </button>
+        </h1>
+        <span class="sr-only" id="next-tip">Показать следующую работу</span>
+      </div>
+      <div class="folio" aria-label="Работы Валерия">
+        <div class="print marked" id="print" data-index="0">
+          <img id="detail-photo" width="960" height="1280" src="images/work-3.webp" alt="Пять полок из керамогранита в нише над ванной" fetchpriority="high" draggable="false">
+          <svg id="work-marks" aria-hidden="true" focusable="false" preserveAspectRatio="none"></svg>
+          <div class="loupe" id="loupe" hidden tabindex="0" role="group" aria-label="Лупа. Перетащите её по фото или используйте клавиши со стрелками.">
+            <div class="lens" aria-hidden="true"></div>
+          </div>
+          <div class="ink-note" aria-hidden="true">Двигайте лупу
+            <svg viewBox="0 0 90 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M84 6C78 32 52 45 12 42M27 29C15 38 6 41 6 41s11 5 18 12"/></svg>
+          </div>
+          <button id="markup" type="button" aria-pressed="true" aria-label="Скрыть разметку">
+            <svg class="icon" aria-hidden="true"><use href="#plan-pencil"/></svg>
+            <span>Скрыть</span>
+          </button>
+          <button class="open-photo" id="see-photo" aria-label="Открыть фото на весь экран"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+        </div>
+        <div class="folio-controls">
+          <div class="arrows">
+            <button type="button" class="round" data-slide="-1" aria-label="Предыдущая работа"><svg class="icon" aria-hidden="true"><use href="#prev"/></svg></button>
+            <span class="counter"><b id="detail-number">01</b><span> / </span>05</span>
+            <button type="button" class="round" data-slide="1" aria-label="Следующая работа"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+          </div>
+          <div id="shortcuts" role="group" aria-label="Выбрать работу"></div>
+          <button id="all-photos" class="all-photos" aria-label="Все 12 фото"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg><span>Все 12<span class="photos-label"> фото</span></span></button>
+        </div>
+      </div>
+      <div class="story" aria-live="polite" aria-atomic="true">
+        <h2 class="sr-only" id="detail-title">Полки над ванной</h2>
+        <p class="caption" id="detail-caption">Каждую из пяти полок подгонял по месту. У стенок ниши оставил тонкий зазор под затирку.</p>
+      </div>
+      <div class="album-links">
+        <a class="button primary" href="#calc"><svg class="icon" aria-hidden="true"><use href="#calculator"/></svg>Рассчитать стоимость</a>
+        <a href="#reviews" class="inline-rating" aria-label="Читать отзывы">
+          <span><svg class="icon" aria-hidden="true"><use href="#star"/></svg><b data-rating>4,8</b></span>
+          <span><span data-review-count>16 отзывов</span> на Авито</span>
+        </a>
+      </div>
+    </section>
+    <div class="tint">
+      <section id="calc" class="container section">
+        <div class="section-top">
+          <h2>Сколько выйдет?</h2>
+          <button form="calc-form" type="reset" class="reset"><svg class="icon" aria-hidden="true"><use href="#redo"/></svg>Сбросить</button>
+        </div>
+        <div class="calc-layout">
+          <form id="calc-form" novalidate>
+            <div class="tabs" role="group" aria-label="Как посчитать работу">
+              <button type="button" aria-pressed="true" data-mode="room">По размерам</button>
+              <button type="button" aria-pressed="false" data-mode="area">По площади</button>
+              <button type="button" aria-pressed="false" data-mode="only">Без укладки</button>
+            </div>
+            <div id="room-fields">
+              <div class="dimensions">
+                <label class="field"><span>Длина</span><span class="entry"><input type="text" inputmode="decimal" id="length" value="2,4" maxlength="8" autocomplete="off" aria-label="Длина, м"><span>м</span></span></label>
+                <label class="field"><span>Ширина</span><span class="entry"><input type="text" inputmode="decimal" id="width" value="1,8" maxlength="8" autocomplete="off" aria-label="Ширина, м"><span>м</span></span></label>
+                <label class="field"><span>Высота</span><span class="entry"><input type="text" inputmode="decimal" id="height" value="2,6" maxlength="8" autocomplete="off" aria-label="Высота, м"><span>м</span></span></label>
+              </div>
+              <div class="surfaces">
+                <label class="surface">
+                  <input id="walls" type="checkbox" aria-label="Стены" checked>
+                  <svg class="icon" aria-hidden="true"><use href="#plane-walls"/></svg>
+                  <span>Стены<small id="wall-size"></small></span>
+                  <svg class="state-icon icon" aria-hidden="true"><use href="#check"/><use href="#plus"/></svg>
+                </label>
+                <label class="surface">
+                  <input id="floor" type="checkbox" aria-label="Пол" checked>
+                  <svg class="icon" aria-hidden="true"><use href="#plane-floor"/></svg>
+                  <span>Пол<small id="floor-size"></small></span>
+                  <svg class="state-icon icon" aria-hidden="true"><use href="#check"/><use href="#plus"/></svg>
+                </label>
+                <label class="door"><input id="door" type="checkbox" role="switch" checked><span>Вычесть дверь <small>1,6 м²</small></span></label>
+              </div>
+            </div>
+            <div id="area-fields" hidden>
+              <label class="field"><span>Площадь под плитку</span><span class="entry"><input type="text" inputmode="decimal" id="area" value="20" maxlength="8" autocomplete="off" aria-label="Площадь под плитку, м²"><span>м²</span></span></label>
+              <p>Если считаете стены, вычтите окна и двери.</p>
+            </div>
+            <div id="tile-block">
+              <h3>Какую плитку кладём?</h3>
+              <details id="materials">
+                <summary aria-label="Выбрать плитку"><span id="current-tile"></span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+                <div id="options" role="radiogroup" aria-label="Вид плитки"></div>
+              </details>
+            </div>
+            <div id="works-block">
+              <h3 id="works-prompt">Что ещё нужно сделать?</h3>
+              <div id="extra-list"></div>
+              <button type="button" id="pick-work" aria-haspopup="dialog">
+                <span class="add-icon"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></span>
+                <span><b>Добавить работы</b><small>Сантехника, демонтаж, тёплый пол…</small></span>
+              </button>
+            </div>
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+          </form>
+          <aside class="result" id="total" aria-label="Предварительный расчёт">
+            <div class="result-top">
+              <div><h3 id="result-title">Ваш расчёт</h3><span id="sum-area"></span></div>
+              <svg id="scheme" aria-hidden="true" viewBox="0 0 170 128"></svg>
+            </div>
+            <div id="breakdown"></div>
+            <div class="total-row" aria-live="polite"><span>Итого</span><output id="sum" form="calc-form">—</output></div>
+            <p id="cost-hint">Это примерная цена за работу. Плитка, клей и другие материалы сюда не входят.</p>
+            <button type="button" class="button primary" id="discuss">Обсудить детали<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </aside>
+        </div>
+      </section>
+    </div>
+    <section id="services" class="container section services">
+        <div>
+          <h2>Услуги и цены</h2>
+          <p>Цены за работу без материалов. Нажмите на плюс рядом с услугой, чтобы добавить её в расчёт.</p>
+          <a id="rates-link" class="rates-link" href="#total">Мой расчёт <b></b><svg class="icon" aria-hidden="true"><use href="#chevron-up"/></svg></a>
+        </div>
+        <div id="service-list"></div>
+      </section>
+    <section class="section container about" id="about">
+      <div class="signature">
+        <div class="portrait"><img loading="lazy" src="images/valeriy.webp" width="935" height="936" alt="Валерий на объекте"></div>
+        <h2>Меня зовут <span>Валерий</span></h2>
+      </div>
+      <div class="letter">
+        <p>Кладу плитку и занимаюсь сантехникой в&nbsp;Ростове-на-Дону.</p>
+        <p>Пришлите мне фото и размеры ванной. Расскажите, что хотите поменять, или покажите пару примеров, которые вам нравятся.</p>
+        <p>Предложу несколько вариантов под ваш бюджет и объясню, какой я бы выбрал и почему. Посчитаю, сколько понадобится плитки, клея и затирки, и отдельно распишу стоимость работ.</p>
+        <a class="button avito" href="https://www.avito.ru/user/c0b49e902072087815d47de39dfe68d2/profile?id=7752804720&amp;iid=7752804720&amp;page_from=from_item_messenger&amp;src=messenger" target="_blank" rel="noopener noreferrer"><svg class="icon " aria-hidden="true"><use href="#avito"/></svg>Написать на Авито</a>
+      </div>
+    </section>
+    <section class="section reviews container" id="reviews">
+      <div class="section-top">
+        <h2>Что пишут заказчики</h2>
+        <a class="summary" href="https://www.avito.ru/user/c0b49e902072087815d47de39dfe68d2/profile?id=7752804720&amp;iid=7752804720&amp;page_from=from_item_messenger&amp;src=messenger" target="_blank" rel="noopener noreferrer"><svg class="icon " aria-hidden="true"><use href="#avito"/></svg><b data-rating>4,8</b><svg class="icon " aria-hidden="true"><use href="#star"/></svg><span data-review-count>16 отзывов</span> на Авито</a>
+      </div>
+      <div class="quotes" id="quotes"></div>
+      <div class="review-foot">
+        <p id="review-date"></p>
+        <a class="underline" href="https://www.avito.ru/user/c0b49e902072087815d47de39dfe68d2/profile?id=7752804720&amp;iid=7752804720&amp;page_from=from_item_messenger&amp;src=messenger" target="_blank" rel="noopener noreferrer">Все отзывы на Авито</a>
+      </div>
+    </section>
+
+  </main>
+  <a id="live-total" href="#total" hidden><span>К расчёту</span><strong></strong><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+  <div class="mobile-dock" hidden>
+    <a class="button primary" href="#calc"><svg class="icon" aria-hidden="true"><use href="#calculator"/></svg>Рассчитать</a>
+    <a class="button avito" href="https://www.avito.ru/user/c0b49e902072087815d47de39dfe68d2/profile?id=7752804720&amp;iid=7752804720&amp;page_from=from_item_messenger&amp;src=messenger" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#avito"/></svg>Написать</a>
+  </div>
+  <footer>
+    <div class="container">
+      <a class="brand" href="#top" aria-label="Валерий, плитка и сантехника. В начало">
+          <span class="avatar"><img src="images/avatar.webp" alt="" width="256" height="256"></span>
+          <span>Валерий<small>Плитка и сантехника</small></span>
+        </a>
+      <a href="#works">Работы</a><a href="#services">Услуги</a><a href="#calc">Калькулятор</a><a href="#reviews">Отзывы</a>
+      <a class="back" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-toolbar">
+      <button class="all-photos" id="show-grid"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg>Все фото</button>
+      <h3 id="viewer-title">Все фотографии</h3>
+      <button class="round close" aria-label="Закрыть фото" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="all-grid"></div>
+    <div class="stage" hidden>
+      <div id="frame">
+        <img id="large-photo" draggable="false" alt="">
+      </div>
+      <div id="film" role="group" aria-label="Фотографии альбома"></div>
+      <div class="viewer-controls">
+        <button class="round" data-photo="-1" aria-label="Предыдущее фото"><svg class="icon" aria-hidden="true"><use href="#prev"/></svg></button>
+        <div id="photo-count" aria-live="polite"></div>
+        <button class="round" data-photo="1" aria-label="Следующее фото"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="picker" aria-labelledby="picker-title">
+    <div class="picker-wrap">
+      <div class="picker-head">
+        <h3 id="picker-title">Выберите работы</h3>
+        <button type="button" class="round close" data-close aria-label="Закрыть список"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <label class="search"><svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+        <input type="search" id="find-service" placeholder="Например, сифон" aria-label="Поиск работ" autocomplete="off">
+      </label>
+      <div class="picker-scroll">
+        <div id="work-options"></div>
+        <p id="not-found" hidden>Такой работы в списке нет. Попробуйте другое слово или уточните цену у Валерия.</p>
+      </div>
+      <div class="picker-actions">
+        <span aria-live="polite"><span id="picked-info"></span><strong id="pick-total"></strong></span>
+        <button type="button" data-close class="button primary">Готово</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="message" aria-labelledby="message-title">
+    <div class="message-inner">
+      <button class="round close" data-close aria-label="Закрыть"><svg class="icon " aria-hidden="true"><use href="#close"/></svg></button>
+      <h3 id="message-title">Сообщение Валерию</h3>
+      <p>Можно поправить текст перед отправкой. Скопируйте его и вставьте в чат на Авито.</p>
+      <textarea id="estimate" rows="8" aria-label="Текст сообщения"></textarea>
+      <div class="actions">
+        <button id="copy-estimate" class="button primary"><svg class="icon " aria-hidden="true"><use href="#copy"/></svg>Скопировать</button>
+        <a class="button avito" href="https://www.avito.ru/user/c0b49e902072087815d47de39dfe68d2/profile?id=7752804720&amp;iid=7752804720&amp;page_from=from_item_messenger&amp;src=messenger" target="_blank" rel="noopener noreferrer"><svg class="icon " aria-hidden="true"><use href="#avito"/></svg>Написать на Авито</a>
+      </div>
+      <p class="copy-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>
